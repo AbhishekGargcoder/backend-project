@@ -1,0 +1,1 @@
+{"version":3,"file":"socketServer.d.ts","sourceRoot":"","sources":["../../src/websocket/socketServer.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAU,MAAM,WAAW,CAAC;AAG3C,iBAAS,gBAAgB,CAAC,MAAM,EAAE,GAAG,GAAG,MAAM,CAY7C;AAED,eAAe,gBAAgB,CAAC"}
